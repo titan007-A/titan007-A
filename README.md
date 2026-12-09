@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card/dark.svg">
+  <img src="card/light.svg" alt="Siddhant Shukla: B.Tech Computer Science student at MJPRU, building an AI video editor; works with Python, PyTorch, FastAPI, React and Next.js" width="100%">
+</picture>
+
 ## Hi, I'm Siddhant
 
 B.Tech Computer Science student at MJPRU (2024 to 2028). I build things with machine learning and then try to make them usable by someone who is not me: a UI, a deploy, a README that tells you what breaks.
@@ -12,7 +17,8 @@ Right now most of my time goes into a video editor that plans and checks its own
 |---|---|---|
 | [Agentic AI Editor](https://github.com/titan007-A/Agentic-AI-Editor) | Give it a long video and a preset; it transcribes, plans the cuts, renders short clips and reviews its own output. Runs on local models. Python, FastAPI, Next.js, 1,700+ tests. | [README](https://github.com/titan007-A/Agentic-AI-Editor#readme) |
 | [Meeting Copilot](https://github.com/titan007-A/Co-pilot-conference) | Listens to a call, keeps a rolling memory of it, and drafts a two-line answer when you are asked something hard. Desktop and browser versions. | [Live demo](https://meeting-copilot-snowy.vercel.app) |
-| [Basketball analysis](https://github.com/titan007-A/Basketball_YOLO_analysis) | Tracks players and the ball in game footage with YOLO, splits teams by shirt colour and works out possession and passes. | [Live viewer](https://basketball-yolo-analysis.vercel.app) |
+| [Sideline](https://github.com/titan007-A/sideline-sports-analysis) | Sports video analysis that runs in the browser: player tracking, team split, ball trail and heatmaps from a clip, a camera or a shared live stream. Started as a basketball pipeline in Python, which is still in the repo. | [Open it](https://sideline-sports-pi.vercel.app) |
+| [Folio3D](https://github.com/titan007-A/folio3d) | A builder for 3D portfolio sites: choose colours, fonts, the 3D scene and the animations, then share a link or download one HTML file. | [Open it](https://folio3d-three.vercel.app) |
 | [GPT-2 inference engine](https://github.com/titan007-A/gpt2-inference-engine) | GPT-2's inference path written by hand, matching HuggingFace token for token, benchmarked after every step. | [Phase 1 results](https://github.com/titan007-A/gpt2-inference-engine#numbers-so-far) |
 
 ### Smaller and older
@@ -23,7 +29,7 @@ Right now most of my time goes into a video editor that plans and checks its own
 
 ### What I work with
 
-Python, PyTorch, FastAPI, scikit-learn, YOLO, Whisper, FFmpeg, SQL · TypeScript, React, Next.js · Git, Linux
+Python, PyTorch, FastAPI, scikit-learn, YOLO, Whisper, FFmpeg, SQL · TypeScript, React, Next.js, Three.js · Git, Linux
 
 ### Get in touch
 

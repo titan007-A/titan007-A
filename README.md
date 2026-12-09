@@ -15,7 +15,7 @@ Right now most of my time goes into a video editor that plans and checks its own
 
 | Project | What it is | Try it |
 |---|---|---|
-| [Agentic AI Editor](https://github.com/titan007-A/Agentic-AI-Editor) | Give it a long video and a preset; it transcribes, plans the cuts, renders short clips and reviews its own output. Runs on local models. Python, FastAPI, Next.js, 1,700+ tests. | [README](https://github.com/titan007-A/Agentic-AI-Editor#readme) |
+| [Agentic AI Editor](https://github.com/titan007-A/Agentic-AI-Editor) | Give it a long video and a preset; it transcribes, plans the cuts, renders short clips and reviews its own output. Runs on local models. Python, FastAPI, Next.js, 1,700+ tests. | [Live demo](https://agentic-editor-demo.vercel.app) (read only) |
 | [Meeting Copilot](https://github.com/titan007-A/Co-pilot-conference) | Listens to a call, keeps a rolling memory of it, and drafts a two-line answer when you are asked something hard. Desktop and browser versions. | [Live demo](https://meeting-copilot-snowy.vercel.app) |
 | [Sideline](https://github.com/titan007-A/sideline-sports-analysis) | Sports video analysis that runs in the browser: player tracking, team split, ball trail and heatmaps from a clip, a camera or a shared live stream. Started as a basketball pipeline in Python, which is still in the repo. | [Open it](https://sideline-sports-pi.vercel.app) |
 | [Folio3D](https://github.com/titan007-A/folio3d) | A builder for 3D portfolio sites: choose colours, fonts, the 3D scene and the animations, then share a link or download one HTML file. | [Open it](https://folio3d-three.vercel.app) |

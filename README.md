@@ -19,7 +19,7 @@ Right now most of my time goes into a video editor that plans and checks its own
 | [Meeting Copilot](https://github.com/titan007-A/Co-pilot-conference) | Listens to a call, keeps a rolling memory of it, and drafts a two-line answer when you are asked something hard. Desktop and browser versions. | [Live demo](https://meeting-copilot-snowy.vercel.app) |
 | [Sideline](https://github.com/titan007-A/sideline-sports-analysis) | Sports video analysis that runs in the browser: player tracking, team split, ball trail and heatmaps from a clip, a camera or a shared live stream. Started as a basketball pipeline in Python, which is still in the repo. | [Open it](https://sideline-sports-pi.vercel.app) |
 | [Folio3D](https://github.com/titan007-A/folio3d) | A builder for 3D portfolio sites: choose colours, fonts, the 3D scene and the animations, then share a link or download one HTML file. | [Open it](https://folio3d-three.vercel.app) |
-| [GPT-2 inference engine](https://github.com/titan007-A/gpt2-inference-engine) | GPT-2's inference path written by hand, matching HuggingFace token for token, benchmarked after every step. | [Phase 1 results](https://github.com/titan007-A/gpt2-inference-engine#numbers-so-far) |
+| [GPT-2 inference engine](https://github.com/titan007-A/gpt2-inference-engine) | GPT-2's inference path written by hand, then made fast step by step: KV cache, sdpa, fp16, a CUDA graph, batching, a streaming server. 413 tokens a second, 3.07× HuggingFace, with identical output. The failed experiments are in the numbers too. | [The numbers](https://gpt2-engine-numbers.vercel.app) |
 
 ### Smaller and older
 

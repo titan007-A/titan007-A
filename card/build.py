@@ -7,6 +7,7 @@ from html import escape
 
 USER = "titan007-A"
 WIDTH = 60                      # characters in the right-hand column
+RAMP = " .:;itfLCG08@"            # must match make_ascii.py
 
 def api(path):
     req = urllib.request.Request(f"https://api.github.com/{path}", headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-card"})
@@ -74,10 +75,16 @@ def render(theme, art, rows):
             half = WIDTH // 2 - 2
             cell = lambda k, v, w: span("k", k + ":") + span("d", " " + "." * max(2, w - len(k) - len(v) - 3) + " ") + span("v", v)
             out.append(span("d", ". ") + cell(k1, v1, half) + span("d", " | ") + cell(k2, v2, WIDTH - half - 5))
-    count = max(len(art), len(out))
-    height = count * step + 44
-    y = lambda i, n: 36 + (i + (count - n) / 2) * step
-    art_svg = "".join(f'<tspan x="{left}" y="{y(i, len(art)):.0f}">{escape(row)}</tspan>' for i, row in enumerate(art))
+    # ascii.txt is written for a light page (dense letters = dark). On the dark card the ramp is flipped,
+    # so dark parts of the photo stay dark there too.
+    if theme == "dark":
+        art = [row.ljust(max(map(len, art))).translate(str.maketrans(RAMP, RAMP[::-1])) for row in art]
+    cols = max(len(r) for r in art)
+    asize = min(size, 385 / (cols * 0.6)); astep = asize * 1.2
+    height = round(max(len(out) * step, len(art) * astep) + 44)
+    y = lambda i, n: (height - n * step) / 2 + size + i * step
+    top = (height - len(art) * astep) / 2 + asize
+    art_svg = "".join(f'<tspan x="{left}" y="{top + i * astep:.1f}">{escape(row)}</tspan>' for i, row in enumerate(art))
     info_svg = "".join(f'<tspan x="{right}" y="{y(i, len(out)):.0f}">{row}</tspan>' for i, row in enumerate(out))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="950" height="{height}" viewBox="0 0 950 {height}" role="img" aria-label="Siddhant Shukla: profile summary and GitHub stats">
 <style>
@@ -85,7 +92,7 @@ text {{ font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", 
 .a {{ fill: {c["art"]}; }} .t {{ fill: {c["text"]}; font-weight: 700; }} .k {{ fill: {c["key"]}; }} .v {{ fill: {c["value"]}; }} .d {{ fill: {c["dots"]}; }}
 </style>
 <rect x="0.5" y="0.5" width="949" height="{height - 1}" rx="12" fill="{c["bg"]}" stroke="{c["border"]}"/>
-<text class="a" xml:space="preserve">{art_svg}</text>
+<text class="a" xml:space="preserve" style="font-size:{asize:.2f}px">{art_svg}</text>
 <text xml:space="preserve">{info_svg}</text>
 </svg>
 '''

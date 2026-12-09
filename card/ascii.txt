@@ -1,13 +1,53 @@
-
-
-                                   .;
-           ;fGCti       0         0@
-      ;f0@@@@@@@@@@@@880G808888@@@8:
-     :;iii;ii::t8L0008GCCfti;C8;          ....
-ii;::...t;..    LL  f8;:i.    8L   iGL::;i::::
-8000000000GGCCCLCGCCCCCGGGGCCCCGCCCCCLLLffffff
-::;ii;iiittttttfLfLffffffftftiittttfffLLLCCCCC
-     iC008000GC0888@@@@@88@@@88800Gi
-       :fG8@@@@@@@80GLt:G0.   .. .0@i
-            ;tt;.       .          :.
-                                     :.
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffftttttttttttttiiiiiiiiiii;;;;;;;;;:::::::::::::
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLCLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffftttttttttttttiiiiiiiiiii;;;;;;;;;;::::::::::::::::
+CCCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLfffffffffffffttttttttttttiiiiiiiiiii;;;;;;;;;;;;:::::::::::::......
+CCCCCCCCCCCCLLCCLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffttttttttttttiiiiiiiiii;;;;;;;;;;;;:::::::::::::..........
+LLLLLLLCLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffttttttttttttiiiiiiiiii;;;;;;;;;;;:::::::::::::::.............
+LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffftttttttttttttiiiiiiiiii;;;;;;;;;;:::::::::::::::.................
+LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffttttttttttttttiiiiiiiiii;;;;;;;;;;::::::::::::::......................
+LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLffffffffffffffftttttttttttttttiiiiiiiiiii;;;;;;;;::::::::::::::.......................
+LLLLLLLLLLLLLLLLLLLLLLLLLLLfffffffffffffffftttttttttttttttiiiiiiiiii;;;;;;;;;:::::::::::::::......................
+LLLLLLLLLLLLLLLLLLfffffffffffffffffffftttttttttttttttiiiiiiiiiiii;;;;;;;;;;:::::::::::::......................
+LLLLLLLLfffffffffffffffffffffffffffftttttttttttttiiiiiiiiiiiii;;;;;;;;;;;::::::::::::....................
+fffffffffffffffffffffffffffffffffttttttttttttiiiiiiiiii;;;;;;;;;;;;;;::::::::::.....................
+ffffffffffffffffffftfttttttttttttttttttiiiiiiiiiiiiii;;;;;;;;;;:::::::::::.....................
+fffffffffffffffttttttttttttttttttiiiiiiiiiiiiiiiii;;;;;;;;;;::::::::::.....................
+ffffffffffffffttttttttttiiiiiiiiiiiiiiiiiii;;;;;;;;;;;;;;::::::::::...................
+fffffffffffffffttttttttiiiiiiiiiiiiii;;;;;;;;;;;;;;;;:::::::::::..................
+Lffffffttttttttttttttttiiiiiiiii;;;;;;;;;;;;;;;;;;;;;::::::::.................
+fffttttftttiiiiittttitiiiiiii;;;;;;;;;;;;;;;;;;;;::::::::::..............
+ttttiiittiiiiiiiiiii;;;;;;;;;;;;;;;;;;;;;;:;::::::::::::................                          :
+ttiiiiiiiiiiiiiii;;;;;;;;;;;;;;;;;;;;;;;;;;:::::::::::::.............                           i08:
+tiiiiiiiiiii;;;;;;;;;;;;;;;;;;;;;;;;;;;;::::::::::::.:::............ :;                       :G@@L
+ittiiiiiii;;;;;;;;;;;;;;;;;;;;;;;;;;;:::;tfLLCLfti:i;................0@C.                   .L@@@@:
+fftiiiiiiiii;;;;;;;;;;;;;;;;;;;;;;;;;;tL000G8@@@@@888CCLLfti;::..   ;@@@8;                 t8@@@@C
+fiiiiii;;;;;;;;;;;;;;;;;;;;;;;;;;iC0G0@@@@@@@@@@@8@@8@@@@@@@8880GGLfL0GGGGiiittffLLCCCCCCLG@@8@8Ci:::::::;;::::....
+88000GGCLfffttiii;;;;;;;;;;iifLC0888888888888888888888888888888888800GG000888888888@@@@@@@@8@@@@G00GCLfttffiitt;;iittttf
+008000GGG00CCCLLLLfi;;;;fC08@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@8L;::::::::..;tfLCCCCCCCCC
+ittiiiiiiiiiiii;;;;;;iiifCG0888@@@@@@@@@@@@@888888@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@8GGGCLftttttttffLLLLLLLLLLLLLLLLLL
+fftttttttttttttttffLLLLLLfffffLLLLLLLLLLLGCLfffffL08@@G0@@@@@@88@8000000GGCCLLffLC0@8GLiittttffffffLLLLLLLLLLLLLLLLLLLLL
+LLLffLLLfffffffffLffffffLLfffffffffffffffffffffffffG@CLLCGCCCC00@GfLffffttttttttttG@@80LffffffffLCCLLfffLLLLLLLLLLLLLLLL
+8@800@@8GCGGGCCCCCCLLLffffLLLLffC000CfLLLftttttttttC@880ftfff0@@@CLCLC0GLffffttttfL8@@@CtffffffC8@@@8GLLLLLLG0CLLLLLLLLL
+@@@@@@@@@@@@@@@@@@@@@88888@@@@@8@@@@@@@@@88GCCLCCCCG@@@@GG000@@@@08@@@@@@@88000GGGG0@@80G0000008@@@@@@@88888@@@888888888
+88888888888888888888888888888888800800000000000000000000000000GGGG0GGGGGGGG0G0G000GGGGGGGGGGG0GGCCCLCCLLLLLLLfLfffLLfLLC
+088000000000000080000008000800000000000000000888888888888888888888888888888888888888888888888888888888888888888888888888
+GGGGGGG00000000000000000000000080088888880888880880000088880888000000000000000088888880888888888888888888888888@@@@@@@@@
+LLLLLLLLLLLLLCLLCCCCCGCGGGCGGGGCCCGGGGGGGGGCGCCCCCGGGGCGGGCCGCCCCGGGGGGGGGGCCGCCCCCCCCCGGGGCGG00000008800000000000000080
+ffffffffftttttttttttfffffffLLCCCGGGGGGGGG80GGCCCCC8@@@888888888888@88@@8888888000GGCCGCCCCCCCLLLffffffttttftfffffffffLff
+ttttttiiitiiiiiiiiiiiiiitLG08@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@8f;;:::....:::::::::::;;:
+CC0GGGGGG00GGGCCCLLtiiiifG08@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@0080Gfftiii;::::::::;;;
+@@@88800GGCLLfftttiiiiiiiiiitfLC08@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@88000GGG0CCCCCGGG000000000@@@@@0f;;;::::::...........:
+CLLffttttttttttttttttttttttttiiittL0GG8@@@@@@@@@@@@@@@@@@@880GGCLfttif@@@@L:::::::::::::::::f0@@@@0:........:::::::::;;i
+LLffffffffftttttttttttttttttttttttttiitLC0880@@@@@8G8GLLfttii;;;;;;;;;8@@f:::::::::.:::::::::iLGGCLLfffttffftttttttiittf
+fLLfffffffffffftttttttttttttttttttttttttttLCCCCCLftitiiiiiiiiiiiii;;;;fGt:;;:::::::;;iittttffffLLLLCCCCLLLCCCLfLLLLLffff
+LLLfLLffffffffffffffffffffftttttttttttttttttttttttttttttttiiiiiiiiii;;;;;iiiiittttfLLLLLLLLCCCCLLLCCCCCLLLLCCCCLLLLLffff
+LLLLLLLLLLLLLLLLLLLfffffffffffffffffffffffffffftttttttttttttiiiiiiiiiiiiiiiiiiittfffLLffffffLLLCCCLLCCLLffLLLLLftttttttt
+CCCCCLCCCCCCCCCCLLLLLLLLLLLLLLLLLfffffffffffffffffffttttttttttttttiiiiiiiiiii;;iiiiiiiii;;iiiiittttffLfftttffttii;;;iiii
+GCCCCCCGCCCCCCCCCCCCCCCCCCCCLLLLLLLLLLLLLLLLLLLLfffffffffffffttttttttttttiiiiiiiiiiiii;;;;;;;;;;;;;;ittttiitffftttttttff
+GGGGGGGGGGGGGCCCCCCGGCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCLLLLLLLffffffttttttttttiiiiiiiiiii;;;;;;;iiiiiiiiiitttttffff
+00000000000000GGGGGGGGGGGGGGGGGGG00GGGG000000000000000000000000GGGGGCGGCCCLLLLLLLLLLLffffffttttttttttttttttiiittfLLLffff
+88888888888000000000000000000008888080008888888888888888880000000000000000GGGGGGGGGGGGGGGCCCCCCCCCCCCCCCCLLfffLLCCCCCCCL
+8888888888888888888888888888888888888888888888888888888888888888888888888000000000000000000GGGG00GGGGG00GGGGCCCGGGGGGGGC
+88888888888888888888888888888888888888888888888888888888888888888888888888000008888888888800880000000000000GGGGGGGGGGGG0
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888880000000000000GGGGG000
+8888888@8888888888888888888888@@888888888@8@@888@@88888888888888888888888888888888888888888888888888888880000000GG000000

@@ -3,12 +3,13 @@
     python card/make_ascii.py photo.jpg                        # whole picture
     python card/make_ascii.py photo.jpg 0.1 0.3 1.0 0.8        # crop first: left top right bottom, as fractions
     python card/make_ascii.py photo.jpg 0.1 0.3 1.0 0.8 120    # ...and treat anything lighter than 120 (of 255) as empty
+    python card/make_ascii.py photo.jpg 0 0 1 1 255 110        # ...with 110 columns
 """
 import sys
 from PIL import Image, ImageOps
 
 RAMP = " .:;itfLCG08@"       # light to dark
-COLS = 46
+COLS = int(sys.argv[7]) if len(sys.argv) > 7 else 46      # more columns = finer picture (the card shrinks the letters to fit)
 
 img = ImageOps.autocontrast(Image.open(sys.argv[1]).convert("L"), cutoff=2)
 if len(sys.argv) > 5:

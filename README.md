@@ -7,7 +7,7 @@
 
 B.Tech Computer Science student at MJPRU (2024 to 2028). I build things with machine learning and then try to make them usable by someone who is not me: a UI, a deploy, a README that tells you what breaks.
 
-Right now most of my time goes into a video editor that plans and checks its own edits, and into learning what makes model inference fast.
+Right now most of my time goes into maintaining and adding new features to a Multi Agentic AI video editor that plans and checks its own edits and AI-led animations and into learning what makes model inference fast.
 
 **Portfolio:** [siddhant-shukla-zeta.vercel.app](https://siddhant-shukla-zeta.vercel.app)
 
